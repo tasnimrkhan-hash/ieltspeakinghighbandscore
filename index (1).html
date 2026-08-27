@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IELTS Speaking Practice App – Band 6.5 to 9 | Multi-Band Answers + Cambridge Style</title>
+  <meta name="description" content="Free IELTS Speaking practice with Band 6.5, 7, 8 and 9 sample answers for every question. Part 1–3, timers, Cambridge-style topics, vocabulary and self-check.">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root{--primary:#1e3a5f;--accent:#e67e22;--bg:#f4f7fb;--card:#fff;--text:#1a2533;--muted:#5a6a7a;--success:#27ae60;--b65:#7f8c8d;--b7:#2980b9;--b8:#8e44ad;--b9:#c0392b;--border:#e1e8f0;--shadow:0 4px 18px rgba(30,58,95,.07)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;min-height:100vh}
+    header{background:linear-gradient(135deg,#1e3a5f,#2c5282);color:#fff;padding:.9rem 1.2rem;position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.15)}
+    .header-inner{max-width:1140px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem}
+    .logo{font-size:1.25rem;font-weight:700}.logo span{color:var(--accent)}
+    nav{display:flex;gap:.3rem;flex-wrap:wrap}
+    nav button{background:transparent;border:1px solid rgba(255,255,255,.28);color:#fff;padding:.35rem .7rem;border-radius:18px;cursor:pointer;font-size:.8rem;transition:.2s}
+    nav button:hover,nav button.active{background:var(--accent);border-color:var(--accent)}
+    main{max-width:1140px;margin:0 auto;padding:1.3rem 1rem 2rem}
+    .section{display:none;animation:fade .25s ease}.section.active{display:block}
+    @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    h1{font-size:1.65rem;color:var(--primary);margin-bottom:.4rem}
+    h2{font-size:1.3rem;color:var(--primary);margin:1.3rem 0 .6rem}
+    h3{font-size:1.08rem;color:var(--primary);margin:1rem 0 .4rem}
+    p{margin-bottom:.7rem;color:var(--muted)}
+    .card{background:var(--card);border-radius:12px;padding:1.2rem;margin-bottom:1rem;box-shadow:var(--shadow);border:1px solid var(--border)}
+    .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.9rem}
+    .btn{background:var(--primary);color:#fff;border:none;padding:.55rem 1.1rem;border-radius:8px;cursor:pointer;font-size:.9rem;font-weight:500}
+    .btn:hover{background:#2c5282}.btn-accent{background:var(--accent)}.btn-accent:hover{background:#d35400}
+    .btn-outline{background:transparent;border:2px solid var(--primary);color:var(--primary)}.btn-outline:hover{background:var(--primary);color:#fff}
+    .btn-sm{padding:.35rem .8rem;font-size:.82rem}
+    .btn-group{display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0}
+    .topic-select{width:100%;padding:.6rem;border:1px solid var(--border);border-radius:8px;font-size:.95rem;margin-bottom:.8rem;background:#fff}
+    .question-box{background:linear-gradient(135deg,#eef4ff,#f7faff);border-radius:12px;padding:1.2rem;margin:.8rem 0;border:1px solid #c9daf0}
+    .band-tabs{display:flex;gap:.35rem;flex-wrap:wrap;margin:.8rem 0 .5rem}
+    .band-tab{padding:.35rem .75rem;border-radius:20px;border:2px solid transparent;cursor:pointer;font-size:.8rem;font-weight:600;background:#eef2f6;color:var(--muted)}
+    .band-tab.active[data-band="6.5"]{background:var(--b65);color:#fff}.band-tab.active[data-band="7"]{background:var(--b7);color:#fff}
+    .band-tab.active[data-band="8"]{background:var(--b8);color:#fff}.band-tab.active[data-band="9"]{background:var(--b9);color:#fff}
+    .sample-box{background:#fff;border-left:5px solid var(--primary);padding:1rem 1.1rem;margin:.5rem 0 0;border-radius:0 8px 8px 0;font-size:.95rem;color:var(--text);line-height:1.6;min-height:80px}
+    .sample-box[data-band="6.5"]{border-color:var(--b65)}.sample-box[data-band="7"]{border-color:var(--b7)}
+    .sample-box[data-band="8"]{border-color:var(--b8)}.sample-box[data-band="9"]{border-color:var(--b9)}
+    .band-note{font-size:.8rem;color:var(--muted);margin-top:.4rem;font-style:italic}
+    .timer-display{font-size:2.4rem;font-weight:700;color:var(--primary);text-align:center;margin:.8rem 0;font-variant-numeric:tabular-nums}
+    .timer-controls{text-align:center;margin-bottom:.8rem}
+    .tip-box{background:#fff8e8;border-left:4px solid var(--accent);padding:.9rem 1.1rem;margin:1rem 0;border-radius:0 8px 8px 0;font-size:.92rem}
+    .vocab-tag{display:inline-block;background:#e8f5e9;color:#2e7d32;padding:.18rem .5rem;border-radius:5px;font-size:.8rem;margin:.15rem}
+    table{width:100%;border-collapse:collapse;font-size:.88rem;margin:.8rem 0}
+    th,td{border:1px solid var(--border);padding:.55rem .7rem;text-align:left;vertical-align:top}
+    th{background:var(--primary);color:#fff}tr:nth-child(even){background:#f8fafc}
+    .checklist label{display:flex;align-items:flex-start;gap:.5rem;margin:.4rem 0;cursor:pointer;font-size:.92rem}
+    .progress-bar{height:7px;background:var(--border);border-radius:4px;overflow:hidden;margin:.4rem 0 .8rem}
+    .progress-fill{height:100%;background:var(--success);width:0%;transition:width .3s}
+    .cam-book{display:inline-block;background:#eef2ff;color:#3730a3;padding:.15rem .45rem;border-radius:4px;font-size:.75rem;font-weight:600;margin-right:.3rem}
+    footer{text-align:center;padding:1.5rem 1rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--border);margin-top:1.5rem}
+    @media(max-width:600px){.logo{font-size:1.05rem}nav button{padding:.3rem .55rem;font-size:.74rem}h1{font-size:1.35rem}.timer-display{font-size:1.9rem}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="logo">IELTS Speaking <span>Master</span></div>
+    <nav id="mainNav">
+      <button data-section="home" class="active">Home</button>
+      <button data-section="bands">Band Guide</button>
+      <button data-section="part1">Part 1</button>
+      <button data-section="part2">Part 2</button>
+      <button data-section="part3">Part 3</button>
+      <button data-section="cambridge">Cambridge Style</button>
+      <button data-section="tips">Tips</button>
+      <button data-section="practice">Self-Check</button>
+    </nav>
+  </div>
+</header>
+<main>
+<section id="home" class="section active">
+  <h1>IELTS Speaking – Band 6.5 to 9 Multi-Level Practice</h1>
+  <p>See the <strong>exact difference</strong> between Band 6.5, 7, 8 and 9 answers for the same questions. Includes timers and Cambridge-style topics (inspired by books 7–21).</p>
+  <div class="card-grid">
+    <div class="card"><h3>🎯 Multi-Band Answers</h3><p>Every question has four model answers so you can clearly see what lifts a 6.5 response to 7, 8 and 9.</p></div>
+    <div class="card"><h3>📚 Cambridge Style</h3><p>Practice topics and question styles typical of Cambridge IELTS books 7–21 (authentic past-paper flavour).</p></div>
+    <div class="card"><h3>⏱️ Real Timers</h3><p>1-minute preparation + 2-minute speaking timers for Part 2, exactly like the real test.</p></div>
+  </div>
+  <div class="tip-box"><strong>How to use:</strong> Choose a question → compare the four band-level answers → notice vocabulary, grammar and development → practise saying the higher-band version out loud.</div>
+  <div class="btn-group">
+    <button class="btn" onclick="showSection('part1')">Start Part 1</button>
+    <button class="btn btn-accent" onclick="showSection('part2')">Part 2 + Timer</button>
+    <button class="btn btn-outline" onclick="showSection('cambridge')">Cambridge Style</button>
+  </div>
+</section>
+
+<section id="bands" class="section">
+  <h1>Band Descriptors at a Glance</h1>
+  <p>Each criterion is worth 25%. Overall Speaking band = average of the four (rounded).</p>
+  <div class="card">
+    <table>
+      <tr><th>Area</th><th>Band 6.5</th><th>Band 7</th><th>Band 8</th><th>Band 9</th></tr>
+      <tr><td><strong>Fluency</strong></td><td>Willing to speak at length; some hesitation/repetition</td><td>Speaks at length; occasional language-related hesitation</td><td>Fluent; hesitation usually content-related</td><td>Effortless; rare repetition</td></tr>
+      <tr><td><strong>Lexis</strong></td><td>Enough vocabulary; some inappropriacies</td><td>Flexible; some less-common & idiomatic items</td><td>Wide, precise, skilful less-common language</td><td>Full flexibility & precision; natural idioms</td></tr>
+      <tr><td><strong>Grammar</strong></td><td>Mix of simple + complex; frequent complex errors</td><td>Range of complex structures; frequent error-free sentences</td><td>Wide range used flexibly; majority error-free</td><td>Full range, natural accuracy</td></tr>
+      <tr><td><strong>Pronunciation</strong></td><td>Generally understandable; mixed control</td><td>Easy to understand; some Band 8 features</td><td>Wide range sustained; easy throughout</td><td>Full range with precision & subtlety</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="part1" class="section">
+  <h1>Part 1 – Multi-Band Answers</h1>
+  <p>Select a topic and question, then switch between Band 6.5 / 7 / 8 / 9.</p>
+  <select id="part1Topic" class="topic-select" onchange="loadPart1()"></select>
+  <div class="btn-group">
+    <button class="btn btn-sm" onclick="randomPart1()">Random</button>
+    <button class="btn btn-sm btn-outline" onclick="nextPart1Q()">Next Question</button>
+  </div>
+  <div class="question-box">
+    <h3 id="part1Q">Loading…</h3>
+    <div class="band-tabs" id="part1Tabs"></div>
+    <div id="part1Sample" class="sample-box" data-band="7"></div>
+    <div id="part1Note" class="band-note"></div>
+  </div>
+</section>
+
+<section id="part2" class="section">
+  <h1>Part 2 – Cue Card + Multi-Band</h1>
+  <p>1 min prep → 1–2 min speaking. Compare full answers at different band levels.</p>
+  <select id="part2Topic" class="topic-select" onchange="loadPart2()"></select>
+  <div class="btn-group"><button class="btn btn-sm" onclick="randomPart2()">Random Cue Card</button></div>
+  <div class="question-box">
+    <h3 id="part2Title">Loading…</h3>
+    <ul id="part2Bullets" style="padding-left:1.2rem;margin:.6rem 0;color:var(--text)"></ul>
+    <div class="timer-display" id="part2Timer">01:00</div>
+    <div class="timer-controls">
+      <button class="btn btn-sm" id="prepBtn" onclick="startPrepTimer()">Start 1-min Prep</button>
+      <button class="btn btn-sm btn-accent" id="speakBtn" onclick="startSpeakTimer()" disabled>Start 2-min Speak</button>
+      <button class="btn btn-sm btn-outline" onclick="resetPart2Timer()">Reset</button>
+    </div>
+    <div class="band-tabs" id="part2Tabs"></div>
+    <div id="part2Sample" class="sample-box" data-band="8"></div>
+    <div id="part2Note" class="band-note"></div>
+  </div>
+</section>
+
+<section id="part3" class="section">
+  <h1>Part 3 – Discussion Multi-Band</h1>
+  <p>Abstract questions. Higher bands develop ideas with reasons, examples and precise language.</p>
+  <select id="part3Topic" class="topic-select" onchange="loadPart3()"></select>
+  <div class="btn-group">
+    <button class="btn btn-sm" onclick="randomPart3()">Random Set</button>
+    <button class="btn btn-sm btn-outline" onclick="nextPart3Q()">Next Question</button>
+  </div>
+  <div class="question-box">
+    <h3 id="part3Q">Loading…</h3>
+    <div class="band-tabs" id="part3Tabs"></div>
+    <div id="part3Sample" class="sample-box" data-band="8"></div>
+    <div id="part3Note" class="band-note"></div>
+  </div>
+</section>
+
+<section id="cambridge" class="section">
+  <h1>Cambridge-Style Practice</h1>
+  <p>Topics and question styles reflecting the range in official Cambridge IELTS practice tests (Books 7–21). These are <strong>original practice items</strong> written in the same spirit — not verbatim copies of copyrighted material.</p>
+  <div class="tip-box"><strong>Tip:</strong> Use this section for style familiarity, then practise the real tests from the official Cambridge books.</div>
+  <select id="camTopic" class="topic-select" onchange="loadCam()"></select>
+  <div class="btn-group">
+    <button class="btn btn-sm" onclick="randomCam()">Random</button>
+    <button class="btn btn-sm btn-outline" onclick="nextCamQ()">Next Question</button>
+  </div>
+  <div class="question-box">
+    <div id="camMeta" style="margin-bottom:.5rem"></div>
+    <h3 id="camQ">Loading…</h3>
+    <div class="band-tabs" id="camTabs"></div>
+    <div id="camSample" class="sample-box" data-band="8"></div>
+    <div id="camNote" class="band-note"></div>
+  </div>
+</section>
+
+<section id="tips" class="section">
+  <h1>High-Band Tips & Vocabulary</h1>
+  <div class="card">
+    <ul style="padding-left:1.2rem;color:var(--muted)">
+      <li><strong>6.5 → 7:</strong> Speak longer, reduce hesitation, wider connectives, some less-common vocab, more complex sentences.</li>
+      <li><strong>7 → 8:</strong> Hesitation mostly content-related, skilful less-common & idiomatic language, flexible grammar, mostly error-free.</li>
+      <li><strong>8 → 9:</strong> Effortless fluency, precise natural idioms on any topic, full grammatical flexibility, subtle pronunciation features.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <p>
+      <span class="vocab-tag">Well, to be honest…</span> <span class="vocab-tag">I’d say…</span> <span class="vocab-tag">What I mean is…</span>
+      <span class="vocab-tag">On the whole…</span> <span class="vocab-tag">Having said that…</span> <span class="vocab-tag">From my perspective…</span>
+      <span class="vocab-tag">It depends on…</span> <span class="vocab-tag">A case in point is…</span> <span class="vocab-tag">That’s a good question…</span>
+    </p>
+  </div>
+</section>
+
+<section id="practice" class="section">
+  <h1>Self-Assessment Checklist</h1>
+  <div class="card checklist">
+    <h3>Fluency & Coherence</h3>
+    <label><input type="checkbox" class="check-item"> Spoke at length without long awkward pauses</label>
+    <label><input type="checkbox" class="check-item"> Ideas logically organised</label>
+    <label><input type="checkbox" class="check-item"> Used a range of connectives appropriately</label>
+    <label><input type="checkbox" class="check-item"> Limited unnecessary repetition / self-correction</label>
+  </div>
+  <div class="card checklist">
+    <h3>Lexical Resource</h3>
+    <label><input type="checkbox" class="check-item"> Topic-specific and some less-common vocabulary</label>
+    <label><input type="checkbox" class="check-item"> Paraphrased instead of repeating the question</label>
+    <label><input type="checkbox" class="check-item"> Collocations mostly natural</label>
+    <label><input type="checkbox" class="check-item"> Some idiomatic language used naturally</label>
+  </div>
+  <div class="card checklist">
+    <h3>Grammatical Range & Accuracy</h3>
+    <label><input type="checkbox" class="check-item"> Mixed simple and complex structures</label>
+    <label><input type="checkbox" class="check-item"> Several complex forms used</label>
+    <label><input type="checkbox" class="check-item"> Majority of sentences accurate</label>
+    <label><input type="checkbox" class="check-item"> Tense usage consistent</label>
+  </div>
+  <div class="card checklist">
+    <h3>Pronunciation</h3>
+    <label><input type="checkbox" class="check-item"> Easy to understand throughout</label>
+    <label><input type="checkbox" class="check-item"> Clear word and sentence stress</label>
+    <label><input type="checkbox" class="check-item"> Appropriate intonation</label>
+    <label><input type="checkbox" class="check-item"> Natural chunking</label>
+  </div>
+  <div class="progress-bar"><div class="progress-fill" id="checkProgress"></div></div>
+  <p id="checkScore" style="font-weight:600;color:var(--primary)">0 / 16 criteria met</p>
+  <button class="btn btn-outline btn-sm" onclick="resetChecklist()">Reset</button>
+</section>
+</main>
+<footer>IELTS Speaking Master · Multi-band practice · Cambridge-style topics are original practice items inspired by official test style · Not affiliated with British Council, IDP or Cambridge</footer>
+<script>
+const notes={"6.5":"Adequate length, some hesitation/repetition, mostly clear meaning, limited flexibility.","7":"Speaks at length, some less-common vocab, range of complex structures, mostly coherent.","8":"Fluent, precise less-common & idiomatic language, flexible grammar, easy to follow.","9":"Effortless, fully flexible and precise, natural idioms, native-like control."};
+const part1Data={
+"Work / Study":[
+{q:"Do you work or are you a student?",answers:{"6.5":"I’m a student. I study at university. My major is business. It’s okay, sometimes hard.","7":"I’m currently a university student majoring in business administration. It’s quite demanding but I find the subjects interesting overall.","8":"At the moment I’m studying business administration at university. I chose it because I’ve always been interested in how companies operate, and so far I’ve found the mix of theory and practical case studies really engaging.","9":"I’m in my final year of a business administration degree. What I particularly enjoy is the combination of strategic thinking and real-world case studies — it feels directly relevant to the kind of work I hope to do after graduating."}},
+{q:"Do you enjoy your work / studies?",answers:{"6.5":"Yes, I like it. The teachers are good and I learn new things. Sometimes the homework is too much.","7":"Yes, most of the time I enjoy it. The lecturers are knowledgeable and I appreciate learning something new every week, although the workload can be heavy during exam periods.","8":"On the whole, yes. I find the content intellectually stimulating and the discussions in class often push me to think differently. The only downside is the intensity of deadlines around mid-term and finals.","9":"Very much so. There’s a genuine sense of progression — every semester I notice I’m handling more complex material with greater confidence. The collaborative projects are especially rewarding because they mirror real workplace dynamics."}},
+{q:"What is the most challenging part?",answers:{"6.5":"Exams are hard and there is a lot of homework. Time management is difficult for me.","7":"I’d say the volume of assignments and the pressure of exams. Managing my time effectively is something I’m still working on.","8":"The biggest challenge is balancing multiple deadlines while still leaving enough time for deeper understanding rather than just surface-level revision.","9":"For me it’s the need to switch rapidly between different modes of thinking — analytical for quantitative modules, creative for strategy projects — often within the same week."}}
+],
+"Hometown / Home":[
+{q:"Where is your hometown?",answers:{"6.5":"My hometown is a medium city in the south. It has some beaches and is not too big.","7":"I come from a mid-sized coastal city in the south of the country. It’s known for its beaches and relatively relaxed atmosphere.","8":"I’m from a mid-sized coastal city about three hours from the capital. It’s traditionally been a quieter place, though it’s grown noticeably in the last decade.","9":"I grew up in a coastal city that sits roughly halfway between two larger metropolitan areas. It’s long been valued for its beaches and slower pace of life, although recent infrastructure projects have started to change its character."}},
+{q:"What do you like most about your hometown?",answers:{"6.5":"I like the people and the sea. It is peaceful and not very expensive.","7":"What I like most is the combination of friendly people and easy access to the sea. It still feels relatively peaceful compared with bigger cities.","8":"I’d say the sense of community and the natural setting. Even though it’s developed, you can still walk to the beach in fifteen minutes, and people tend to be more relaxed than in the capital.","9":"Two things stand out: the genuine sense of community — people still greet each other in the street — and the immediate access to the coast. That combination of social warmth and natural beauty is surprisingly hard to find elsewhere."}}
+],
+"Hobbies / Free Time":[
+{q:"What do you like to do in your free time?",answers:{"6.5":"I like reading books and watching movies. Sometimes I go for a walk in the park.","7":"I usually spend my free time reading, mostly fiction, and I also enjoy walking in the park when the weather is good. It helps me relax after a busy week.","8":"Reading is my main go-to — I tend to have both a novel and a non-fiction book on the go. When I need to clear my head I go for long walks; I find the combination of movement and being outdoors very restorative.","9":"I’m a fairly avid reader — mostly literary fiction and narrative non-fiction. I also make a point of getting outside most days, even if it’s just a brisk walk. There’s something about the combination of physical movement and mental absorption that resets me better than anything else."}},
+{q:"Have your hobbies changed over the years?",answers:{"6.5":"Yes. When I was young I played football a lot. Now I prefer quieter things like reading.","7":"Yes, quite a bit. As a teenager I was more into team sports, but these days I prefer quieter activities such as reading and cooking because they fit better with my schedule.","8":"Definitely. In my teens and early twenties I spent most of my free time playing football and going out. As work became more demanding I gradually shifted toward activities that require less coordination with other people.","9":"Quite significantly. There was a clear transition in my mid-twenties when the logistics of organising team sports started to feel more effort than reward. I gravitated toward solitary or small-group activities that I can fit around an unpredictable schedule."}}
+],
+"Technology":[
+{q:"How often do you use social media?",answers:{"6.5":"I use it every day. Maybe one or two hours. I check Instagram and sometimes Facebook.","7":"I check social media most days, usually for about an hour in total. I mainly use Instagram and occasionally Twitter to follow news.","8":"Probably more than I should. I open the apps several times a day, though I’ve been trying to limit it to short bursts rather than long scrolling sessions.","9":"Daily, though I’ve become more deliberate about it. I keep notifications off and tend to batch-check a couple of times a day rather than reacting to every ping. It’s useful for news and distant friends, but I treat it as a tool rather than a default activity."}}
+]
+};
+const part2Data=[
+{title:"Describe a person who inspires you",bullets:["who this person is","how you know them","what they do / have done","and explain why they inspire you"],answers:{"6.5":"I want to talk about my teacher. She taught me in high school. She is kind and helps students a lot. She always encourages us to try hard. I admire her because she is patient and never gets angry.","7":"I’d like to talk about my high-school English teacher, Ms. Lee. I first met her when I was 16. She was always well-prepared and made the classes interesting. What inspires me is her patience and the way she believed every student could improve.","8":"The person who has inspired me most is my former high-school music teacher, Ms Klein. She combined high expectations with genuine encouragement. Whenever I felt nervous about a solo she would rehearse with me after class and focus on progress rather than perfection. That mindset has influenced how I approach challenges ever since.","9":"I’d like to talk about my high-school music teacher, Ms Klein. What set her apart was the way she balanced rigorous standards with real warmth. She never lowered the bar, yet she made every student feel capable of reaching it. Her influence still shapes how I mentor junior colleagues at work."}},
+{title:"Describe a place you would like to visit",bullets:["where it is","when you would like to go","what you would like to do there","and explain why you want to visit it"],answers:{"6.5":"I want to visit Kyoto in Japan. I want to go in spring to see the cherry blossoms. I will visit temples and eat Japanese food. I think it is beautiful and peaceful.","7":"I would like to visit Kyoto in Japan, preferably during the cherry-blossom season in spring. While I’m there I’d like to visit some historic temples, walk through the bamboo grove and try traditional food.","8":"Kyoto has been at the top of my list for several years. I’d love to go in late March or early April when the cherry blossoms are out. The combination of historic temples, traditional gardens and the Arashiyama bamboo grove really appeals to me.","9":"If I could choose one place, it would be Kyoto in early April. I’d spend mornings in the quieter temples, afternoons walking the Philosopher’s Path under the blossoms, and evenings exploring smaller neighbourhoods. What draws me is less the checklist of sights and more the atmosphere."}},
+{title:"Describe a skill you have learned recently",bullets:["what the skill is","how you learned it","how often you use it","and explain why it is useful"],answers:{"6.5":"I learned how to use Canva for making posters. I watched YouTube videos. Now I use it for university projects. It is useful because my presentations look better.","7":"Recently I taught myself basic graphic design using Canva. I started because I needed better-looking slides. I followed online tutorials and practised a few times a week.","8":"Over the past year I’ve taught myself the basics of graphic design, mainly through Canva and a little Figma. After several weeks of regular practice I became comfortable with layout, typography and colour. I now use the skill almost weekly.","9":"The skill I’ve developed most deliberately in the last year is visual communication using tools like Canva and Figma. What surprised me is how transferable the underlying principles are. Once you understand visual hierarchy, it improves not only slides but also how you structure written documents."}}
+];
+const part3Data={
+"People & Role Models":[
+{q:"What qualities make someone a good role model?",answers:{"6.5":"I think a good role model should be kind and hard-working. They should set a good example. Honesty is also important.","7":"In my opinion, consistency and integrity are very important. A good role model does what they say and treats people fairly. They should also be able to admit mistakes.","8":"Consistency and integrity stand out for me. Someone who only performs well when it’s convenient isn’t particularly inspiring. Empathy matters too — the ability to understand different perspectives without lowering standards.","9":"The qualities that endure are integrity under pressure and a growth orientation. It’s relatively easy to look admirable when everything is going well; the real test is how someone behaves when the incentives point the other way."}},
+{q:"Do celebrities make good role models for young people?",answers:{"6.5":"Sometimes yes, sometimes no. Some celebrities do good things, but others only care about money and fame. Young people should be careful.","7":"It depends on the individual. Some celebrities use their platform to promote positive messages, while others seem more focused on image. Young people should also look at role models closer to home.","8":"It varies enormously. A minority use their visibility responsibly. Many others present a carefully curated version of life that can create unrealistic expectations. I’d encourage young people to diversify their sources of inspiration.","9":"Celebrity is a poor proxy for character. Visibility and virtue are orthogonal. Local, observable role models — people whose daily choices can actually be seen — tend to be more reliable."}}
+],
+"Travel & Places":[
+{q:"Why do people like visiting new places?",answers:{"6.5":"Because they want to see new things and different cultures. It is interesting and they can take photos. Also it is a break from normal life.","7":"I think the main reasons are curiosity and the desire for a break from routine. Visiting new places exposes people to different cultures, food and ways of living.","8":"Curiosity is fundamental — humans seem wired to explore. Beyond that, travel offers a temporary release from familiar roles and expectations. It can also provide perspective.","9":"At root it’s novelty-seeking combined with the search for perspective. Familiar environments become invisible through habituation; new places force attention. The best trips slightly rearrange how you see your ordinary life when you return."}}
+],
+"Skills & Learning":[
+{q:"What skills will be most important in the future?",answers:{"6.5":"I think computer skills and English are important. Also being able to work with other people. Technology is changing fast so we need to keep learning.","7":"Adaptability and continuous learning will be essential because technology and job markets change quickly. Communication skills and teamwork will also remain very important.","8":"The capacity to learn new things quickly will probably outrank any specific technical skill. Critical thinking, emotional intelligence and cross-cultural collaboration also look increasingly valuable.","9":"Meta-skills will dominate: the ability to learn efficiently, to evaluate information critically, and to collaborate across difference. Specific technical competencies will still matter, but their half-life is shortening."}}
+]
+};
+const camData={
+"Work & Society (Books 12–18 style)":[
+{q:"What are the advantages and disadvantages of working from home?",meta:"Part 3 style · Work / society",answers:{"6.5":"Advantage is no need to travel, so you save time. Disadvantage is you can feel lonely and it is hard to separate work and home life.","7":"One clear advantage is the time saved on commuting, which also reduces stress. On the downside, some people struggle with isolation and find it harder to switch off at the end of the day.","8":"The flexibility and elimination of commuting are significant benefits. However, the blurring of boundaries between work and private life can lead to longer hours, and the loss of informal office interactions may hinder collaboration.","9":"Remote work removes the fixed cost of commuting and can dramatically improve autonomy. The corresponding risks are social isolation, weaker organisational culture, and the tendency for work to expand into personal time."}},
+{q:"Do you think job satisfaction is more important than a high salary?",meta:"Part 3 style · Work values",answers:{"6.5":"I think job satisfaction is more important because if you hate your job you will be unhappy even with a lot of money. But money is also necessary.","7":"In the long run I believe satisfaction matters more. A high salary loses its value if you dread going to work every day. Of course a certain level of income is necessary for security.","8":"Beyond a threshold that covers reasonable living costs, additional salary has diminishing returns compared with meaningful work, autonomy and good relationships with colleagues.","9":"The research on hedonic adaptation suggests that salary increases produce only temporary boosts in happiness. What tends to sustain engagement is a sense of progress, autonomy and contribution."}}
+],
+"Education & Technology (Books 15–19 style)":[
+{q:"How has technology changed the way students learn?",meta:"Part 3 style · Education",answers:{"6.5":"Students can find information easily on the internet. They watch videos and use apps. But sometimes they copy and don’t think by themselves.","7":"Technology has made information much more accessible. Students can watch lectures online and use interactive apps. The risk is that some rely too heavily on quick searches instead of developing deep understanding.","8":"Access to high-quality resources has been democratised. At the same time, the same tools can encourage superficial engagement: skimming and multitasking. The best outcomes occur when technology supports rather than replaces deliberate practice.","9":"Technology has collapsed the marginal cost of information and instruction. That is transformative for access, but it doesn’t automatically produce expertise. Expertise still requires sustained, focused effort and feedback."}}
+],
+"Environment & Lifestyle (Books 10–17 style)":[
+{q:"What can individuals do to reduce environmental damage?",meta:"Part 3 style · Environment",answers:{"6.5":"People can use less plastic, recycle more and use public transport. Also turn off lights when not needed. Small things can help if many people do them.","7":"Individuals can make a difference by reducing single-use plastics, choosing public transport or cycling when possible, and being more mindful of energy and food waste.","8":"Practical steps include cutting unnecessary consumption, shifting to lower-carbon transport, reducing food waste and supporting businesses with better environmental practices. Individual action creates cultural momentum for larger policy changes.","9":"The highest-leverage personal actions tend to be around diet, transport and consumption patterns rather than minor efficiencies. Equally important is civic engagement — supporting policies that address structural drivers."}}
+],
+"People & Relationships (Books 8–16 style)":[
+{q:"Describe a teacher who influenced you (Part 2 style)",meta:"Part 2 style · People",answers:{"6.5":"My maths teacher in secondary school. He explained things clearly and was funny. He helped me pass the exam. I liked him because he cared about students.","7":"I’d like to talk about my secondary-school maths teacher. He had a talent for explaining difficult concepts in simple ways and often used humour. More importantly, he gave extra time to students who were struggling.","8":"One teacher who left a lasting impression was my secondary-school mathematics teacher. What distinguished him was the combination of clarity and high expectations. He never dumbed material down, yet he made students feel that struggle was a normal part of learning.","9":"My secondary-school maths teacher fundamentally altered how I relate to difficulty. He treated confusion as information rather than failure. When a student was stuck he would ask diagnostic questions instead of simply supplying the method. The epistemic habits have stayed with me."}}
+]
+};
+function showSection(id){document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('#mainNav button').forEach(b=>b.classList.toggle('active',b.dataset.section===id));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('#mainNav button').forEach(btn=>btn.addEventListener('click',()=>showSection(btn.dataset.section)));
+function renderTabs(containerId,sampleId,noteId,answers,defaultBand='8'){
+  const container=document.getElementById(containerId);const bands=['6.5','7','8','9'];
+  container.innerHTML=bands.map(b=>`<button class="band-tab ${b===defaultBand?'active':''}" data-band="${b}">Band ${b}</button>`).join('');
+  container.querySelectorAll('.band-tab').forEach(tab=>{tab.addEventListener('click',()=>{container.querySelectorAll('.band-tab').forEach(t=>t.classList.remove('active'));tab.classList.add('active');const band=tab.dataset.band;const box=document.getElementById(sampleId);box.textContent=answers[band]||'';box.dataset.band=band;document.getElementById(noteId).textContent=notes[band]||''})});
+  const box=document.getElementById(sampleId);box.textContent=answers[defaultBand]||'';box.dataset.band=defaultBand;document.getElementById(noteId).textContent=notes[defaultBand]||'';
+}
+let p1Topic=null,p1Idx=0;
+function initPart1(){const sel=document.getElementById('part1Topic');sel.innerHTML=Object.keys(part1Data).map(t=>`<option value="${t}">${t}</option>`).join('');loadPart1()}
+function loadPart1(){p1Topic=document.getElementById('part1Topic').value;p1Idx=0;showPart1()}
+function showPart1(){const item=part1Data[p1Topic][p1Idx];document.getElementById('part1Q').textContent=item.q;renderTabs('part1Tabs','part1Sample','part1Note',item.answers,'7')}
+function nextPart1Q(){p1Idx=(p1Idx+1)%part1Data[p1Topic].length;showPart1()}
+function randomPart1(){const topics=Object.keys(part1Data);p1Topic=topics[Math.floor(Math.random()*topics.length)];document.getElementById('part1Topic').value=p1Topic;p1Idx=Math.floor(Math.random()*part1Data[p1Topic].length);showPart1()}
+let p2Timer=null,p2Sec=60;
+function initPart2(){const sel=document.getElementById('part2Topic');sel.innerHTML=part2Data.map((c,i)=>`<option value="${i}">${c.title}</option>`).join('');loadPart2()}
+function loadPart2(){const card=part2Data[+document.getElementById('part2Topic').value];document.getElementById('part2Title').textContent=card.title;document.getElementById('part2Bullets').innerHTML=card.bullets.map(b=>`<li>${b}</li>`).join('');renderTabs('part2Tabs','part2Sample','part2Note',card.answers,'8');resetPart2Timer()}
+function randomPart2(){const i=Math.floor(Math.random()*part2Data.length);document.getElementById('part2Topic').value=i;loadPart2()}
+function updateTimerDisp(){const m=Math.floor(p2Sec/60),s=p2Sec%60;document.getElementById('part2Timer').textContent=`${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`}
+function startPrepTimer(){clearInterval(p2Timer);p2Sec=60;updateTimerDisp();document.getElementById('prepBtn').disabled=true;document.getElementById('speakBtn').disabled=true;p2Timer=setInterval(()=>{p2Sec--;updateTimerDisp();if(p2Sec<=0){clearInterval(p2Timer);document.getElementById('speakBtn').disabled=false;document.getElementById('part2Timer').textContent='Prep done!'}},1000)}
+function startSpeakTimer(){clearInterval(p2Timer);p2Sec=120;updateTimerDisp();document.getElementById('prepBtn').disabled=true;document.getElementById('speakBtn').disabled=true;p2Timer=setInterval(()=>{p2Sec--;updateTimerDisp();if(p2Sec<=0){clearInterval(p2Timer);document.getElementById('part2Timer').textContent='Time up!'}},1000)}
+function resetPart2Timer(){clearInterval(p2Timer);p2Sec=60;updateTimerDisp();document.getElementById('prepBtn').disabled=false;document.getElementById('speakBtn').disabled=true}
+let p3Topic=null,p3Idx=0;
+function initPart3(){const sel=document.getElementById('part3Topic');sel.innerHTML=Object.keys(part3Data).map(t=>`<option value="${t}">${t}</option>`).join('');loadPart3()}
+function loadPart3(){p3Topic=document.getElementById('part3Topic').value;p3Idx=0;showPart3()}
+function showPart3(){const item=part3Data[p3Topic][p3Idx];document.getElementById('part3Q').textContent=item.q;renderTabs('part3Tabs','part3Sample','part3Note',item.answers,'8')}
+function nextPart3Q(){p3Idx=(p3Idx+1)%part3Data[p3Topic].length;showPart3()}
+function randomPart3(){const topics=Object.keys(part3Data);p3Topic=topics[Math.floor(Math.random()*topics.length)];document.getElementById('part3Topic').value=p3Topic;p3Idx=Math.floor(Math.random()*part3Data[p3Topic].length);showPart3()}
+let camTopic=null,camIdx=0;
+function initCam(){const sel=document.getElementById('camTopic');sel.innerHTML=Object.keys(camData).map(t=>`<option value="${t}">${t}</option>`).join('');loadCam()}
+function loadCam(){camTopic=document.getElementById('camTopic').value;camIdx=0;showCam()}
+function showCam(){const item=camData[camTopic][camIdx];document.getElementById('camMeta').innerHTML=`<span class="cam-book">${item.meta}</span>`;document.getElementById('camQ').textContent=item.q;renderTabs('camTabs','camSample','camNote',item.answers,'8')}
+function nextCamQ(){camIdx=(camIdx+1)%camData[camTopic].length;showCam()}
+function randomCam(){const topics=Object.keys(camData);camTopic=topics[Math.floor(Math.random()*topics.length)];document.getElementById('camTopic').value=camTopic;camIdx=Math.floor(Math.random()*camData[camTopic].length);showCam()}
+function updateChecklist(){const checks=document.querySelectorAll('.check-item');const done=[...checks].filter(c=>c.checked).length;document.getElementById('checkProgress').style.width=(done/checks.length*100)+'%';document.getElementById('checkScore').textContent=`${done} / ${checks.length} criteria met`}
+document.querySelectorAll('.check-item').forEach(c=>c.addEventListener('change',updateChecklist));
+function resetChecklist(){document.querySelectorAll('.check-item').forEach(c=>c.checked=false);updateChecklist()}
+initPart1();initPart2();initPart3();initCam();
+</script>
+</body>
+</html>
